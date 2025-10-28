@@ -1,0 +1,33 @@
+{
+  "name": "jack's-media-maestro",
+  "version": "1.0.0",
+  "description": "An Electron application for managing movie folder icons.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "electron": "^25.0.0"
+  },
+  "devDependencies": {
+    "electron-builder": "^25.0.0"
+  },
+  "homepage": "https://github.com/yourusername/jacks-media-maestro",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/jacks-media-maestro.git"
+  },
+  "keywords": [
+    "electron",
+    "media",
+    "icons",
+    "folder"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/jacks-media-maestro/issues"
+  },
+  "homepage": "https://github.com/yourusername/jacks-media-maestro#readme"
+}

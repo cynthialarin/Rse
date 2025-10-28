@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Jack's Media Miestro</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background:#fafafa;
+      color:#222;
+      padding:20px;
+    }
+    button {
+      margin:8px;
+      padding:8px 16px;
+      font-size:15px;
+    }
+    fieldset {
+      margin-top:15px;
+    }
+    pre {
+      background:#eee;
+      padding:10px;
+      height:200px;
+      overflow:auto;
+      border:1px solid #ccc;
+      white-space:pre-wrap;
+      font-size:13px;
+      line-height:1.4em;
+    }
+
+    #progressBarOuter {
+      width:100%;
+      background:#ddd;
+      border:1px solid #aaa;
+      height:20px;
+      margin-top:10px;
+      position:relative;
+    }
+    #progressBarInner {
+      height:100%;
+      width:0%;
+      background:#4caf50;
+      transition: width 0.2s linear;
+    }
+    #progressText {
+      font-size: 13px;
+      margin-top:5px;
+      color:#333;
+      min-height:1.2em;
+      white-space:pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h2>Jack's Media Miestro – Dad Mode Deluxe</h2>
+
+  <button id="selectBtn">Select Movie Folder</button>
+  <button id="runBtn">Apply Icons</button>
+  <p id="path">No folder selected.</p>
+
+  <fieldset>
+    <legend>Settings</legend>
+    <label>
+      <input type="checkbox" id="autoRefresh">
+      Auto-refresh Explorer when done
+    </label>
+    <br>
+    <button id="saveBtn">Save Settings</button>
+  </fieldset>
+
+  <div id="progressSection">
+    <div id="progressBarOuter">
+      <div id="progressBarInner"></div>
+    </div>
+    <div id="progressText">Idle.</div>
+  </div>
+
+  <pre id="output"></pre>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

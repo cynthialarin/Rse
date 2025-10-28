@@ -1,0 +1,37 @@
+{
+  "name": "jacks-media-miestro-basic",
+  "version": "1.2.0",
+  "description": "Private tool to assign Windows folder icons for movie folders using local .ico files in 'Subs & Posters'.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "electron": "^31.0.0",
+    "fs-extra": "^11.2.0"
+  },
+  "devDependencies": {
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.jacksmediamiestro.basic",
+    "productName": "Jack's Media Miestro",
+    "copyright": "© 2025 Cynthia & Jack",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "app.ico"
+    }
+  }
+}
